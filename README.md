@@ -1,3 +1,5 @@
+> Imported copy of [aws/agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) by aws, kept for reference.
+
 # Agent Toolkit for AWS
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
